@@ -4,8 +4,8 @@
 
 | Платформа | Скачать архив | Что запустить после распаковки |
 |---|---|---|
-| Windows x64 | [Скачать ZIP · 10,03 МБ](https://github.com/PinCerf/Frontline_pub/raw/refs/heads/main/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
-| Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://github.com/PinCerf/Frontline_pub/raw/refs/heads/main/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+| Windows x64 | [Скачать ZIP · 10,03 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/main/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
+| Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/main/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
 
 ## Как играть вместе
 
