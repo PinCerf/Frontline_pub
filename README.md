@@ -1,11 +1,13 @@
 # Frontline 1944
 
-Сетевая игра 10 на 10 · Тестовая сборка 0.0.9.57
+Сетевая игра 10 на 10 · Тестовая сборка 0.0.9.58
 
 | Платформа | Скачать архив | Что запустить после распаковки |
 |---|---|---|
-| Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/e0f7ebc918ea800512047c964db925464202aec2/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
-| Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/e0f7ebc918ea800512047c964db925464202aec2/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+| Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/3d47c5a7eefa27784baa8ff9acfb9f10ce1ab157/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
+| Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/3d47c5a7eefa27784baa8ff9acfb9f10ce1ab157/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+
+На поле боя и тактической карте синие точки принадлежат Германии, красные — СССР.
 
 Аптечка восстанавливает до 40 HP в конце двухсекундной анимации. Повторный клик во время лечения игнорируется. Смена оружия прерывает лечение без расхода аптечки.
 
