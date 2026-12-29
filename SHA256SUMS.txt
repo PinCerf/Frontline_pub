@@ -1,2 +1,2 @@
-63402cafe718c88d7080971c34e46e8d53debef10849e8974181fa3d27f622d7  Frontline-1944-Rust-Windows-x64.zip
-bf48054e38e09b97283fd7dd41d029ece0e215f91b43e2bbf80c239f02212dc0  Frontline-1944-Rust-Mac-Apple-Silicon.zip
+98477a1c5c7cbda47d70e9ff96f15c7f98be5a4818bfa8d8c1c8212aee1587c6  Frontline-1944-Rust-Mac-Apple-Silicon.zip
+e8a4dc3caea4befbec3a331384a5458a91f1aa61820766b85dc74afb6c9742e7  Frontline-1944-Rust-Windows-x64.zip
