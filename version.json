@@ -1,0 +1,16 @@
+{
+  "version": "0.0.9.53",
+  "channel": "playtest",
+  "platforms": {
+    "windows-x64": {
+      "url": "https://github.com/PinCerf/Frontline_pub/raw/refs/heads/main/Frontline-1944-Rust-Windows-x64.zip",
+      "bytes": 10033983,
+      "sha256": "63402cafe718c88d7080971c34e46e8d53debef10849e8974181fa3d27f622d7"
+    },
+    "macos-arm64": {
+      "url": "https://github.com/PinCerf/Frontline_pub/raw/refs/heads/main/Frontline-1944-Rust-Mac-Apple-Silicon.zip",
+      "bytes": 10101586,
+      "sha256": "bf48054e38e09b97283fd7dd41d029ece0e215f91b43e2bbf80c239f02212dc0"
+    }
+  }
+}
