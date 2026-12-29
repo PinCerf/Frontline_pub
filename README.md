@@ -4,8 +4,8 @@
 
 | Платформа | Скачать архив | Что запустить после распаковки |
 |---|---|---|
-| Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/main/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
-| Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/main/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+| Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/e0f7ebc918ea800512047c964db925464202aec2/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
+| Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/e0f7ebc918ea800512047c964db925464202aec2/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
 
 Аптечка восстанавливает до 40 HP в конце двухсекундной анимации. Повторный клик во время лечения игнорируется. Смена оружия прерывает лечение без расхода аптечки.
 
