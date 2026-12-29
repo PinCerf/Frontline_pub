@@ -1,11 +1,13 @@
 # Frontline 1944
 
-Сетевая игра 10 на 10 · Тестовая сборка 0.0.9.54
+Сетевая игра 10 на 10 · Тестовая сборка 0.0.9.56
 
 | Платформа | Скачать архив | Что запустить после распаковки |
 |---|---|---|
 | Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/main/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
 | Mac с чипом Apple M-серии | [Скачать ZIP · 10,10 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/main/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+
+> Для машин в сетевом матче нужен обновлённый игровой сервер. В одиночной игре они уже доступны.
 
 ## Как играть вместе
 

@@ -1,11 +1,22 @@
-# Изменения
+# История версий
+
+## 0.0.9.56 · [Текущая сборка](README.md)
+
+- У каждой базы на всех четырёх картах появился ГАЗ-67. Каждые 30 секунд пустая машина возвращается на базу. Занятая остаётся на месте. Для сетевой игры с машинами требуется обновлённый сервер.
+- Из промежуточной версии 0.0.9.55 вошли обмен оружия по E, начисление XP и кредитов после матча, линейная чувствительность мыши и отключаемое ускорение.
+
+# Предыдущие сборки
 
 ## 0.0.9.54
+
+[Windows x64](https://raw.githubusercontent.com/PinCerf/Frontline_pub/2e2ec02e5cb11fa8c88bc5f4232ac2283372349b/Frontline-1944-Rust-Windows-x64.zip) · [Mac Apple Silicon](https://raw.githubusercontent.com/PinCerf/Frontline_pub/2e2ec02e5cb11fa8c88bc5f4232ac2283372349b/Frontline-1944-Rust-Mac-Apple-Silicon.zip)
 
 - Фоновый запуск без окна подтверждения, автоматический выход после закрытия вкладок.
 - Пинг в правом нижнем углу сетевого матча.
 
 ## 0.0.9.53 · Первая публичная тестовая сборка
+
+[Windows x64](https://raw.githubusercontent.com/PinCerf/Frontline_pub/3559daeea97426cfe90a6dd1d96a82e4f9c02562/Frontline-1944-Rust-Windows-x64.zip) · [Mac Apple Silicon](https://raw.githubusercontent.com/PinCerf/Frontline_pub/3559daeea97426cfe90a6dd1d96a82e4f9c02562/Frontline-1944-Rust-Mac-Apple-Silicon.zip)
 
 - Автономный загрузчик на Rust для Windows x64 и macOS Apple Silicon.
 - 183 файла клиента встроены в приложение.
