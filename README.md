@@ -1,11 +1,13 @@
 # Frontline 1944
 
-Сетевая игра 10 на 10 · Тестовая сборка 0.0.9.59
+Сетевая игра 10 на 10 · Тестовая сборка 0.0.9.60
 
 | Платформа | Скачать архив | Что запустить после распаковки |
 |---|---|---|
-| Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/abe7fed9d9477d08aca2ce6b2bfe733a6759a5bf/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
-| Mac с чипом Apple M-серии | [Скачать ZIP · 10,11 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/abe7fed9d9477d08aca2ce6b2bfe733a6759a5bf/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+| Windows x64 | [Скачать ZIP · 10,04 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/a7aa0f6983b67dc90f1b7b500f33882f9337b9ae/Frontline-1944-Rust-Windows-x64.zip) | Frontline1944.exe |
+| Mac с чипом Apple M-серии | [Скачать ZIP · 10,11 МБ](https://raw.githubusercontent.com/PinCerf/Frontline_pub/a7aa0f6983b67dc90f1b7b500f33882f9337b9ae/Frontline-1944-Rust-Mac-Apple-Silicon.zip) | Frontline 1944.app |
+
+Все 16 моделей оружия и совместимые с ними модификации открыты с первого запуска. Покупки и повышение звания не требуются. В захвате и сетевой игре у каждой стороны свой набор оружия. В свободном режиме доступен весь каталог.
 
 Единственная активная карта — «Депо». В сетевом режиме сглажено движение ГАЗ-67 и камеры от первого и третьего лица. Оптимизированы проверки столкновений с далёкими препятствиями.
 

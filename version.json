@@ -1,16 +1,16 @@
 {
-  "version": "0.0.9.59",
+  "version": "0.0.9.60",
   "channel": "playtest",
   "platforms": {
     "windows-x64": {
-      "url": "https://raw.githubusercontent.com/PinCerf/Frontline_pub/abe7fed9d9477d08aca2ce6b2bfe733a6759a5bf/Frontline-1944-Rust-Windows-x64.zip",
-      "bytes": 10044427,
-      "sha256": "5a5b670e41a837213eee8ba61a5695acae3d47802e8987b72b6ee62c35fb0aa0"
+      "url": "https://raw.githubusercontent.com/PinCerf/Frontline_pub/a7aa0f6983b67dc90f1b7b500f33882f9337b9ae/Frontline-1944-Rust-Windows-x64.zip",
+      "bytes": 10044458,
+      "sha256": "f6b6c58e4f8fe359b29abe4fa6bf63c89523b2022b589b7dfb1686c5f7d1632a"
     },
     "macos-arm64": {
-      "url": "https://raw.githubusercontent.com/PinCerf/Frontline_pub/abe7fed9d9477d08aca2ce6b2bfe733a6759a5bf/Frontline-1944-Rust-Mac-Apple-Silicon.zip",
-      "bytes": 10110298,
-      "sha256": "646c9a94215cd5b5219c8a2c6e49a3134cb9ef75d496d9a0b00389cbd5a671c7"
+      "url": "https://raw.githubusercontent.com/PinCerf/Frontline_pub/a7aa0f6983b67dc90f1b7b500f33882f9337b9ae/Frontline-1944-Rust-Mac-Apple-Silicon.zip",
+      "bytes": 10110349,
+      "sha256": "b76a968130e93e2fe8003aec3bf411bb09f02d62c9aff7acec6aabed09b080f8"
     }
   }
 }
